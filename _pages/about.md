@@ -49,6 +49,9 @@ I am always open to collaboration and the exchange of ideas. If you'd like to di
 </ul>
 <ul>
     <li>
+        [2026-12] I will serve as an Area Chair for NAACL 2027. <br> 
+    </li>
+    <li>
         [2026-12] Four papers are accepted by ICLR 2027, thanks for all of my collaborators. <br> 
         "RIGOR: Representation-Instrumented Generation with Outcome-Gated Refinement for Budgeted Discovery" <br> 
         <i><strong>Xiaogeng Liu</strong>, David S Rosenberg, Enrico Santus. </i> <br>
