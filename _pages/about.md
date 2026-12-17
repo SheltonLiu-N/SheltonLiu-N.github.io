@@ -333,6 +333,9 @@ Weidi Luo<sup>*</sup>, Tianyu Lu<sup>*</sup>, Qiming Zhang<sup>*</sup>, <strong>
 - *2025.10* NeurIPS 2025 Top Reviewer
 - *2022.10* Chinese National Scholarship (Top 1%)
 
+# 🤝 Academic Services
+- Area Chair: NAACL 2027
+
 # 📖 Educations
 - *2025.08 - present*, Ph.D, Johns Hopkins University, Baltimore, Maryland, USA.
 - *2023.09 - 2025.06*, Ph.D, University of Wisconsin-Madison, Madison, Wisconsin, USA.
