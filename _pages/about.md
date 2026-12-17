@@ -334,7 +334,11 @@ Weidi Luo<sup>*</sup>, Tianyu Lu<sup>*</sup>, Qiming Zhang<sup>*</sup>, <strong>
 - *2022.10* Chinese National Scholarship (Top 1%)
 
 # 🤝 Academic Services
-- Area Chair: NAACL 2027
+- *2027* Area Chair: NAACL
+- *2026* Reviewer: NeurIPS, ICLR, ICML, CVPR, COLM, ACL ARR
+- *2025* Reviewer: NeurIPS, ICLR, ICML, CVPR, ICCV, TIFS
+- *2024* Reviewer: NeurIPS, ICLR, ICML, CVPR, AAAI, TPAMI
+- *2023* Reviewer: NeurIPS, ICLR, ICML, CVPR, ICCV
 
 # 📖 Educations
 - *2025.08 - present*, Ph.D, Johns Hopkins University, Baltimore, Maryland, USA.
