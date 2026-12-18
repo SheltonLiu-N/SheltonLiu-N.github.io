@@ -52,6 +52,8 @@ I am always open to collaboration and the exchange of ideas. If you'd like to di
         [2026-12] Four papers are accepted by ICLR 2027, thanks for all of my collaborators. <br> 
         "RIGOR: Representation-Instrumented Generation with Outcome-Gated Refinement for Budgeted Discovery" <br> 
         <i><strong>Xiaogeng Liu</strong>, David S Rosenberg, Enrico Santus. </i> <br>
+        <a href="https://arxiv.org/abs/2605.04808" target="_blank">"DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents"</a> <br> 
+        <i>Zhaorun Chen<sup>†</sup>, Xun Liu<sup>†</sup>, Haibo Tong<sup>†</sup>, Chengquan Guo<sup>†</sup>, Jiawei Zhang<sup>†</sup>, Mintong Kang<sup>†</sup>, Chejian Xu<sup>†</sup>, Qichang Liu<sup>†</sup>, <strong>Xiaogeng Liu</strong><sup>†</sup>, Tianneng Shi<sup>†</sup>, Chaowei Xiao, Sanmi Koyejo, Percy Liang, Dawn Song, Bo Li. </i> (<sup>†</sup> core contributors) <br>
     </li>
     <li>
         [2026-09] Three papers are accepted by NeurIPS 2026, thanks for all of my collaborators. <br> 
